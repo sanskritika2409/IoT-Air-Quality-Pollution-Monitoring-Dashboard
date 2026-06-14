@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.csv
+.env
+.vscode/
+.idea/
+outputs/*.png

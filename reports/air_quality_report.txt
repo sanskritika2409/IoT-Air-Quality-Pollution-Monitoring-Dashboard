@@ -1,0 +1,12 @@
+IoT Air Quality Monitoring Report
+
+Parameters:
+- AQI
+- Temperature
+- Humidity
+
+Outputs:
+- Pollution Category
+- Alerts
+- Dashboard Visualization
+- CSV Logs

@@ -1,0 +1,13 @@
+body{
+    font-family: Arial;
+    margin:20px;
+}
+
+h1{
+    color:#1f4e79;
+}
+
+#content{
+    padding:20px;
+    background:#f2f2f2;
+}
